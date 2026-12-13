@@ -1,0 +1,16 @@
+{
+  "name": "coherta",
+  "version": "1.0.0",
+  "description": "Review B2B sales campaigns, lead lists and LinkedIn post performance in Coherta.",
+  "author": {
+    "name": "Coherta ApS",
+    "email": "support@coherta.com"
+  },
+  "homepage": "https://www.coherta.com/uk",
+  "keywords": [
+    "sales",
+    "campaigns",
+    "linkedin"
+  ],
+  "mcpServers": "./mcp.json"
+}
